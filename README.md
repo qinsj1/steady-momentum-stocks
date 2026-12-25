@@ -1,5 +1,10 @@
 # Steady Momentum — predicted-stocks-week-01 entry
 
+[![make.fun bounty](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+![rank](https://make.fun/badge/predicted-stocks-week-01/qinsj1/steady-momentum-stocks/rank.svg)
+![reward](https://make.fun/badge/predicted-stocks-week-01/qinsj1/steady-momentum-stocks/reward.svg)
+
+
 A live US-equities paper-trading bot for the make.fun bounty
 **Predict next week's hottest stocks** (`predicted-stocks-week-01`), trading on
 [predicted.gg](https://predicted.gg) across the NYSE sessions of
