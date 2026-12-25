@@ -1,0 +1,4 @@
+node/.bot-state.json
+out/
+.env
+*.key
